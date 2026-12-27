@@ -30,8 +30,6 @@ link() {
   ln -s "$from" "$dest"
 }
 
-link "${SRC}/CLAUDE.md" "${DEST}/CLAUDE.md"
-
 for hook in "${SRC}"/hooks/*; do
   link "$hook" "${DEST}/hooks/$(basename "$hook")"
 done
@@ -41,15 +39,21 @@ for skill in "${SRC}"/skills/*; do
   link "$skill" "${DEST}/skills/$(basename "$skill")"
 done
 
+echo ""
+echo "files from private repository:"
+
+if [ -f "${CLAUDE_PRIVATE_DIR}/CLAUDE.md" ]; then
+  link "${CLAUDE_PRIVATE_DIR}/CLAUDE.md" "${DEST}/CLAUDE.md"
+else
+  echo "    (skipped CLAUDE.md: ${CLAUDE_PRIVATE_DIR}/CLAUDE.md not found)"
+fi
+
 if [ -d "${CLAUDE_PRIVATE_DIR}/skills" ]; then
-  echo ""
-  echo "files from private repository:"
   for skill in "${CLAUDE_PRIVATE_DIR}"/skills/*; do
     [ -d "$skill" ] || continue
     link "$skill" "${DEST}/skills/$(basename "$skill")"
   done
 else
-  echo ""
   echo "    (skipped private skills: ${CLAUDE_PRIVATE_DIR}/skills not found)"
 fi
 
