@@ -1,5 +1,6 @@
 tap "heroku/brew"
 tap "jhlee0409/tap"
+tap "stablyai/orca"
 
 # Homebrew will not load a formula or cask from a third-party tap until it is
 # trusted, so the entries from the taps above are marked trusted here.
@@ -32,6 +33,7 @@ brew "wget"
 cask "1password"
 cask "1password-cli"
 cask "android-studio"
+cask "antigravity-cli"
 cask "chatgpt"
 cask "claude"
 cask "jhlee0409/tap/claude-code-history-viewer", trusted: true
@@ -56,6 +58,7 @@ cask "miro"
 cask "nani"
 cask "ngrok"
 cask "notion"
+cask "stablyai/orca/orca", trusted: true
 cask "poedit"
 cask "slack"
 cask "spotify"
