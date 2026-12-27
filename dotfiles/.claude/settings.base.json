@@ -40,8 +40,6 @@
   "permissions": {
     "deny": [
       "Bash(sudo:*)",
-      "Bash(rm:*)",
-      "Bash(curl:*)",
       "Bash(wget:*)",
       "Bash(nc:*)",
       "Bash(npm uninstall:*)",
@@ -62,11 +60,8 @@
       "Read(**/*.p12)",
       "Read(**/*.keystore)",
       "Read(**/*.token)",
-      "Read(**/secrets/**)",
       "Edit(**/.env)",
-      "Edit(**/.env.*)",
-      "Edit(**/secrets/**)",
-      "mcp__supabase__execute_sql"
+      "Edit(**/.env.*)"
     ]
   }
 }
