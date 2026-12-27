@@ -25,6 +25,7 @@ install_app 1289583905 # Pixelmator Pro
 install_app 425424353  # The Unarchiver
 install_app 512464723  # AS Timer
 install_app 539883307  # LINE
+install_app 937984704  # Amphetamine
 # MeetingBar is installed as a Homebrew cask (install_brew.sh)
 
 echo "Install Mac App Store packages...Done!"
