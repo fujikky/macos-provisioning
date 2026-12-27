@@ -8,11 +8,27 @@
   "alwaysThinkingEnabled": true,
   "effortLevel": "xhigh",
   "tui": "fullscreen",
+  "theme": "dark",
   "switchModelsOnFlag": true,
-  "remoteControlAtStartup": false,
+  "remoteControlAtStartup": true,
   "agentPushNotifEnabled": true,
   "skipAutoPermissionPrompt": true,
   "voiceEnabled": true,
+  "skipWorkflowUsageWarning": true,
+  "enabledPlugins": {
+    "claude-security@claude-plugins-official": true,
+    "datadog@claude-plugins-official": true,
+    "figma@claude-plugins-official": true,
+    "yomiyasu@yomiyasu": true
+  },
+  "extraKnownMarketplaces": {
+    "yomiyasu": {
+      "source": {
+        "source": "github",
+        "repo": "nanaism/yomiyasu"
+      }
+    }
+  },
   "hooks": {
     "PermissionRequest": [
       {
